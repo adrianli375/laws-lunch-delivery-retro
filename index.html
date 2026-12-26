@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>羅記外賣有限公司 · 2019 復刻典藏版 | 真誠餐廳小廚</title>
+  <meta name="description" content="羅記外賣有限公司（物流部）2019–2020 復刻典藏版靜態網站：完整收錄真誠餐廳小廚一月份學生單拼雙拼餐單、漢字餐、真誠小炒皇，以及歷史訂飯紀錄與九折帳目透視。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='%23b8332a'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fbf7f0' font-family='serif' font-weight='bold'%3E羅%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-block">
+        <div class="brand-seal" aria-label="2019 復刻典藏">
+          <span>貳零壹玖</span>
+          <span>復刻典藏</span>
+        </div>
+        <div class="brand-titles">
+          <p class="brand-kicker">香港灣仔寶靈頓道 22 號地下（南洋酒店側）· 真誠餐廳小廚</p>
+          <h1>羅記外賣有限公司</h1>
+          <p class="brand-sub">物流部 2019–2020 歷史復刻版 · 唯讀原檔零改動</p>
+        </div>
+      </div>
+
+      <div class="cutoff-panel" aria-live="polite">
+        <div class="cutoff-header">
+          <span class="cutoff-label">截單時間 (Winter Time)</span>
+          <span class="cutoff-time-badge">10:27:00 AM</span>
+        </div>
+        <div class="cutoff-clock" id="hk-clock">--:--:--</div>
+        <div class="cutoff-status" id="cutoff-status">計算香港時間中…</div>
+      </div>
+    </div>
+
+    <nav class="top-nav" aria-label="主要導覽">
+      <div class="container nav-inner">
+        <a href="#order-section" class="nav-link active" id="nav-order">復刻落單機</a>
+        <a href="#notice-section" class="nav-link" id="nav-notice">物流部通告</a>
+        <a href="#menu-archive" class="nav-link" id="nav-menu">原版餐牌圖鑑</a>
+        <a href="#history-section" class="nav-link" id="nav-history">2020 歷史檔案庫</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-layout">
+    <!-- Notice Section (Collapsible / Authentic Verbatim 2019 Copy) -->
+    <section id="notice-section" class="notice-banner" aria-labelledby="notice-heading">
+      <div class="notice-head">
+        <div>
+          <h2 id="notice-heading">羅記外賣有限公司 · 物流部通告</h2>
+          <p class="notice-meta">原文完整保留自 2019 年 9 月 13 日建立之 Google Form（未作任何刪改）</p>
+        </div>
+        <button type="button" class="btn-ghost" id="toggle-notice-btn" aria-expanded="true" aria-controls="notice-body">
+          收起通告
+        </button>
+      </div>
+      <div class="notice-body" id="notice-body">
+        <p class="notice-salutation">各位：</p>
+        <p class="notice-intro">為提升本公司之工作效率，請留意以下事項：</p>
+        <ol class="notice-list">
+          <li>各位可預訂提前訂飯，唯每天不一定有訂飯服務，訂飯前請先聯絡我們</li>
+          <li>訂飯的截單時間為 <strong>上午10:27:00分 (winter time)</strong> (以本公司Google form作準)，即日起生效，逾時訂講可能不作處理，請自行負擔後果</li>
+          <li>凡訂講數字/英文字母餐，請於表格選擇相應的數字/英文字母 (例如: <code>6F</code>)</li>
+          <li>請於表格上填上真實姓名或可供本公司職員辨認之別名；不能辨認身份者，本公司或有機會不向該人士提訂飯服務</li>
+          <li>若真誠小廚不能把外賣飯盒準時送達，本公司將會儘快通知各位，若有不便之處，尚請各位見諒</li>
+        </ol>
+        <div class="notice-signoff">
+          <span>羅記外賣有限公司</span>
+          <span>物流部 啟</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordering Section -->
+    <section id="order-section" class="order-workspace" aria-labelledby="order-heading">
+      <div class="order-builder">
+        <div class="section-header">
+          <div>
+            <h2 id="order-heading">復刻落單機</h2>
+            <p class="section-desc">重現 2019 年分流表格，並將原版 120 個雙拼選項升級為直覺點選介面。所有新落單僅儲存在本機瀏覽器，絕不改動原版 Google Form。</p>
+          </div>
+          <div class="price-strip" aria-label="羅記團購價目">
+            <span>單拼 <strong>$30</strong></span>
+            <span>雙拼 <strong>$36</strong></span>
+            <span>漢字餐 <strong>$36</strong></span>
+            <span>真誠小炒 <strong>$41</strong></span>
+          </div>
+        </div>
+
+        <!-- Step 1: Identity & Date -->
+        <div class="form-card">
+          <div class="card-step-label">
+            <span class="step-num">壹</span>
+            <h3>基本資料</h3>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="customer-name">Your name? <span class="req">*</span></label>
+              <input type="text" id="customer-name" placeholder="輸入真實姓名或可辨認別名（如 Samuel、Elliott）" autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="order-date">日期 <span class="req">*</span></label>
+              <input type="date" id="order-date" />
+              <p class="field-hint" id="period-auto-hint">自動對應 1 月份學生餐單期數</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Category & Dish Selection -->
+        <div class="form-card">
+          <div class="card-step-label">
+            <span class="step-num">貳</span>
+            <h3>飯盒類別與菜式</h3>
+          </div>
+
+          <div class="category-tabs" role="tablist" aria-label="飯盒類別">
+            <button type="button" role="tab" class="cat-tab active" id="tab-single" data-cat="單拼" aria-selected="true">
+              <span class="cat-title">單拼</span>
+              <span class="cat-price">$30</span>
+              <span class="cat-note">原價 $32 · 選 1 款</span>
+            </button>
+            <button type="button" role="tab" class="cat-tab" id="tab-double" data-cat="雙拼" aria-selected="false">
+              <span class="cat-title">雙拼</span>
+              <span class="cat-price">$36</span>
+              <span class="cat-note">原價 $38 · 任拼 2 款</span>
+            </button>
+            <button type="button" role="tab" class="cat-tab" id="tab-hanzi" data-cat="漢字餐" aria-selected="false">
+              <span class="cat-title">漢字餐</span>
+              <span class="cat-price">$36</span>
+              <span class="cat-note">炒粉麵飯 / XO 烏冬</span>
+            </button>
+            <button type="button" role="tab" class="cat-tab" id="tab-stirfry" data-cat="真誠小炒" aria-selected="false">
+              <span class="cat-title">真誠小炒</span>
+              <span class="cat-price">$41</span>
+              <span class="cat-note">原價 $45 · 焗飯/蒸飯/小炒</span>
+            </button>
+          </div>
+
+          <!-- Student Menu (Single / Double) -->
+          <div id="panel-student" class="dish-panel">
+            <div class="period-bar">
+              <div class="period-switch" role="group" aria-label="學生餐單日期段">
+                <button type="button" class="period-btn active" id="period-1" data-period="1-15">1日 – 15日 餐單</button>
+                <button type="button" class="period-btn" id="period-2" data-period="16-31">16日 – 31日 餐單</button>
+              </div>
+              <p class="selection-counter" id="student-counter">請選擇 1 款菜式</p>
+            </div>
+
+            <div class="student-columns">
+              <div class="student-col">
+                <h4 class="col-title">數字餐（1 – 8）</h4>
+                <div class="dish-grid" id="grid-numbers"></div>
+              </div>
+              <div class="student-col">
+                <h4 class="col-title">字母餐（A – H）</h4>
+                <div class="dish-grid" id="grid-letters"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hanzi / Stir-fry Menu -->
+          <div id="panel-text-menu" class="dish-panel hidden">
+            <div class="custom-dish-box">
+              <label for="custom-dish-input" id="custom-dish-label">請輸入飯盒名稱 <span class="req">*</span></label>
+              <div class="search-input-row">
+                <input type="text" id="custom-dish-input" placeholder="可直接輸入（如 XO Udon），或從下方原版餐牌點選…" />
+                <button type="button" class="btn-clear-sm" id="clear-dish-input" aria-label="清除輸入">清除</button>
+              </div>
+            </div>
+
+            <div class="menu-filter-bar" id="subcat-filters"></div>
+            <div class="text-dish-list" id="text-dish-list"></div>
+          </div>
+        </div>
+
+        <!-- Step 3: Drink -->
+        <div class="form-card">
+          <div class="card-step-label">
+            <span class="step-num">參</span>
+            <h3>飲品選擇</h3>
+          </div>
+          <p class="field-desc">奉送盒裝飲品、例湯或熱飲；轉汽水或凍飲加 <strong>$3</strong>（不填默認紙包檸茶）。</p>
+          <div class="drink-chips" id="drink-chips" role="group" aria-label="常用飲品快選">
+            <button type="button" class="chip active" data-drink="">紙包檸茶（默認）</button>
+            <button type="button" class="chip" data-drink="例湯">例湯</button>
+            <button type="button" class="chip" data-drink="熱奶茶">熱奶茶</button>
+            <button type="button" class="chip" data-drink="hot coffee">熱咖啡 (hot coffee)</button>
+            <button type="button" class="chip" data-drink="熱檸茶">熱檸茶</button>
+            <button type="button" class="chip chip-cold" data-drink="凍檸茶">凍檸茶 (+$3)</button>
+            <button type="button" class="chip chip-cold" data-drink="凍奶茶">凍奶茶 (+$3)</button>
+            <button type="button" class="chip chip-cold" data-drink="凍咖啡">凍咖啡 (+$3)</button>
+            <button type="button" class="chip chip-cold" data-drink="凍檸水">凍檸水 (+$3)</button>
+            <button type="button" class="chip chip-cold" data-drink="罐裝可樂 (汽水)">罐裝可樂 (+$3)</button>
+          </div>
+          <div class="field drink-custom-field">
+            <label for="drink-input">飲品備註（可自由填寫，偵測到「凍 / Cold / Iced / 汽水」自動加 $3）</label>
+            <input type="text" id="drink-input" placeholder="留空默認紙包檸茶" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Receipt / Order Ticket -->
+      <aside class="ticket-column" aria-label="即時外賣落單飛">
+        <div class="ticket-paper">
+          <div class="ticket-perforation" aria-hidden="true"></div>
+          <div class="ticket-head">
+            <span class="ticket-shop">羅記外賣有限公司</span>
+            <span class="ticket-tag">外賣飛</span>
+          </div>
+          <p class="ticket-sub">真誠餐廳小廚 · 灣仔寶靈頓道 22 號</p>
+
+          <dl class="ticket-rows">
+            <div class="ticket-row">
+              <dt>訂餐人</dt>
+              <dd id="t-name" class="muted">未填寫</dd>
+            </div>
+            <div class="ticket-row">
+              <dt>日期</dt>
+              <dd id="t-date">—</dd>
+            </div>
+            <div class="ticket-row">
+              <dt>類別</dt>
+              <dd id="t-cat">單拼</dd>
+            </div>
+            <div class="ticket-row ticket-dish-row">
+              <dt>餐號 / 菜式</dt>
+              <dd id="t-dish" class="muted">尚未選擇</dd>
+            </div>
+            <div class="ticket-row">
+              <dt>飲品</dt>
+              <dd id="t-drink">紙包檸茶（默認）</dd>
+            </div>
+          </dl>
+
+          <div class="ticket-divider"></div>
+
+          <div class="ticket-pricing">
+            <div class="price-line">
+              <span>飯盒基本價</span>
+              <span class="mono" id="t-base-price">$30</span>
+            </div>
+            <div class="price-line">
+              <span>凍飲 / 汽水附加</span>
+              <span class="mono" id="t-drink-fee">$0</span>
+            </div>
+            <div class="price-line total-line">
+              <span>合共應付</span>
+              <span class="mono total-amount" id="t-total">$30</span>
+            </div>
+            <div class="price-line cost-hint">
+              <span>物流部九折成本參考</span>
+              <span class="mono" id="t-cost">$28.8</span>
+            </div>
+          </div>
+
+          <div class="ticket-actions">
+            <button type="button" class="btn-primary" id="submit-local-btn">模擬落單（存於本機）</button>
+            <button type="button" class="btn-secondary" id="copy-whatsapp-btn">複製 WhatsApp 落單文字</button>
+          </div>
+          <p class="ticket-feedback" id="ticket-feedback" role="status" aria-live="polite"></p>
+
+          <div class="ticket-footer-links">
+            <a href="https://docs.google.com/forms/d/1DmX3F2q2oDr5tEoD7rPpVebQ5uew39N-r-AKz8mGeF4/viewform" target="_blank" rel="noopener noreferrer">
+              檢視原版 2019 Google Form ↗
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Original Menu Archive Viewer -->
+    <section id="menu-archive" class="archive-section" aria-labelledby="menu-archive-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="menu-archive-heading">原版餐牌高清圖鑑</h2>
+          <p class="section-desc">直接保存自原版 Google Form 內頁之真誠餐廳小廚 2020 年 1 月份實體餐牌。點擊圖片可放大細閱。</p>
+        </div>
+      </div>
+
+      <div class="menu-gallery">
+        <figure class="menu-frame">
+          <button type="button" class="menu-zoom-btn" data-img="assets/menu-student.jpg" data-caption="真誠餐廳小廚 · 學生【1月份餐單】（訂滿100元9折）">
+            <img src="assets/menu-student.jpg" alt="真誠餐廳小廚學生1月份餐單：單拼32元雙拼38元、1日至15日及16日至31日菜式" loading="lazy" />
+            <span class="zoom-badge">點擊放大</span>
+          </button>
+          <figcaption>
+            <strong>學生【1月份餐單】</strong>
+            <span>單拼 $32 / 雙拼 $38（訂滿 $100 九折）· 經典小食 · 悠閒茶敘 · 團體到會</span>
+          </figcaption>
+        </figure>
+
+        <figure class="menu-frame">
+          <button type="button" class="menu-zoom-btn" data-img="assets/menu-main.jpg" data-caption="真誠餐廳小廚 · $36 漢字餐、$45 特式焗飯／泡飯／蒸飯／小炒皇">
+            <img src="assets/menu-main.jpg" alt="真誠餐廳小廚主餐牌：36元漢字餐、45元特式焗飯、豬骨湯泡飯、原盅皇牌蒸飯、真誠小炒皇及川菜篇" loading="lazy" />
+            <span class="zoom-badge">點擊放大</span>
+          </button>
+          <figcaption>
+            <strong>$36 漢字餐 · $45 真誠小炒皇</strong>
+            <span>XO 豬扒炒烏冬、特式焗飯、豬骨湯泡飯、原盅皇牌蒸飯、真誠小炒皇</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Historical Responses & Accounting Ledger -->
+    <section id="history-section" class="history-section" aria-labelledby="history-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="history-heading">2020 歷史訂單檔案庫與物流部帳目</h2>
+          <p class="section-desc">完整收錄自 <code>羅記外賣 (Responses)</code> 試算表之珍藏紀錄（2020 年 1 月），並重現當年 <code>Sheet2</code> 的九折成本計數公式。</p>
+        </div>
+        <div class="history-controls">
+          <button type="button" class="filter-pill active" data-filter="all">全部訂單</button>
+          <button type="button" class="filter-pill" data-filter="archive">2020 歷史原檔 (6)</button>
+          <button type="button" class="filter-pill" data-filter="local" id="filter-local-btn">本機模擬落單 (0)</button>
+        </div>
+      </div>
+
+      <div class="ledger-summary" aria-label="帳目統計摘要">
+        <div class="ledger-stat">
+          <span class="stat-label">總飯盒數</span>
+          <strong class="stat-value mono" id="stat-count">6</strong>
+        </div>
+        <div class="ledger-stat">
+          <span class="stat-label">應收總額 (Amount to be received)</span>
+          <strong class="stat-value mono" id="stat-received">$210.0</strong>
+        </div>
+        <div class="ledger-stat">
+          <span class="stat-label">九折成本 (Amount to be paid)</span>
+          <strong class="stat-value mono" id="stat-paid">$192.6</strong>
+        </div>
+        <div class="ledger-stat stat-accent">
+          <span class="stat-label">物流部微薄差價</span>
+          <strong class="stat-value mono" id="stat-margin">+$17.4</strong>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ledger-table">
+          <thead>
+            <tr>
+              <th>來源</th>
+              <th>飯盒日期</th>
+              <th>訂餐人</th>
+              <th>類別</th>
+              <th>餐號 / 菜式</th>
+              <th>飲品</th>
+              <th class="num">應收</th>
+              <th class="num">九折成本</th>
+            </tr>
+          </thead>
+          <tbody id="ledger-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="history-footer">
+        <p class="trivia-note">
+          歷史冷知識：2020 年 1 月紀錄中，<strong>Elliott</strong> 連續四次點選 <code>XO Udon</code>（漢字餐），創下羅記外賣單一菜式忠誠度紀錄。
+        </p>
+        <button type="button" class="btn-ghost btn-danger-text hidden" id="clear-local-orders-btn">清除本機模擬訂單</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>羅記外賣有限公司 · 物流部</strong>（2019–2020 歷史復刻靜態網站）</p>
+      <p class="footer-note">本網站僅作歷史懷舊與靜態展示用途，原版 Google Form 與試算表完全保持唯讀未作改動。</p>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="關閉圖片">✕</button>
+      <img src="" alt="" id="lightbox-img" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
